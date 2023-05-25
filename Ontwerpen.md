@@ -1,4 +1,4 @@
-* Wireflow
+* [Wireflow](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Ontwerpen#wireflow)
 * Breakdown schets
 
 We kwamen samen als Visual Thinking om een UI Stack te maken. We deden dit in een Figma bestand dat [hier](https://www.figma.com/file/JfuYtxJWFQRI0MsouXhyBR/Visual-Thinking-UI-Stack?type=whiteboard&node-id=0-1) te vinden is.
