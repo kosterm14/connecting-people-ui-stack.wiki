@@ -1,4 +1,4 @@
-* De opdracht
+* [De opdracht](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Analyse#de-opdracht)
 * Doel van de opdracht
 * Definition of done
 
