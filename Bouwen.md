@@ -19,7 +19,7 @@ Ik voegde de states toe aan de HTML en heb deze met behulp van Javascript op `di
 ```
 
 ## CSS
-Met de CSS verander ik de `color` en `font-size` van de spans. Ik heb ervoor gekozen om de offline state altijd op `display: none` te zetten omdat je nooit in mijn chatroom zal zijn zonder een actieve internet verbinding. Het is dus een beetje onnodig voor mijn gevoel.
+Met de CSS verander ik de `color` en `font-size` van de spans.
 
 ``` css
 span.loading,
