@@ -1,6 +1,6 @@
 * [De opdracht](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Analyse#de-opdracht)
 * [Doel van de opdracht](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Analyse#doel-van-de-opdracht)
-* Definition of done
+* [Definition of done](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Analyse#definition-of-done)
 
 ## De opdracht
 
