@@ -1,3 +1,8 @@
+* [Chatroom](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Bouwen#chatroom)
+* [HTML](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Bouwen#html)
+* [CSS](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Bouwen#css)
+* [JS](https://github.com/kosterm14/connecting-people-ui-stack/wiki/Bouwen#js)
+
 ## Chatroom
 Ik heb verschillende states toegevoegd aan mijn chatroom om zo een empty, loading en offline state te hebben.
 
